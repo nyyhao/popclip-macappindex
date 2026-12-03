@@ -1,0 +1,8 @@
+name: Search Mac App Index
+identifier: com.macappindex.popclip.extension.search
+description: Search selected text on Mac App Index to find native macOS apps and alternatives.
+keywords: mac app index macos apps software directory alternatives search native
+popclip version: 4151
+icon: symbol:magnifyingglass
+url: https://macappindex.com/apps?q=***
+cleanQuery: true
