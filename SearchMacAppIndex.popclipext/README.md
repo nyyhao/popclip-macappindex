@@ -20,3 +20,4 @@ When you click this action, PopClip sends the selected text as a URL query param
 ## Changelog
 
 - 2026-12-03: Initial release (v1.0.0).
+- 2026-12-03: Directory submission build (v1.0.1).
